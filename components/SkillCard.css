@@ -1,0 +1,24 @@
+.chips li.skill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+}
+
+.skill-icon {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    background: #fff;
+    border-radius: 4px;
+}
+
+.skill-icon[hidden] {
+    display: none;
+}
+
+.skill-icon img {
+    width: 20px;
+    height: 20px;
+}
